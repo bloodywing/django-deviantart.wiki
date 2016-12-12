@@ -11,7 +11,9 @@ Simply run:
 ## Important, add this to your django settings
 
 DEVIANTART_SCOPE (Optional, default just uses 'browse')
+
 DEVIANTART_CLIENT_ID (Required)
+
 DEVIANTART_CLIENT_SECRET (Required)
 
 ## Modify your urls.py
